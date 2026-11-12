@@ -14,6 +14,7 @@ public class Servico {
         this.descricao = descricao;
         this.numServico = contadorId;
         this.status = ("EM  ANALISE");
+        System.out.println("Serviço cadastrado.");
 
     }
 
