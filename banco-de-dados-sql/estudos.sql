@@ -1,0 +1,4 @@
+CREATE DATABASE estudos_sql;
+
+SHOW DATABASES;
+
